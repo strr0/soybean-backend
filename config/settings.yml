@@ -1,0 +1,28 @@
+settings:
+  application:
+    mode: debug
+    port: 8080
+    readtimeout: 60
+    writetimeout: 60
+  logger:
+    level: debug
+    filename: logs/app.log
+    maxsize: 100
+    maxbackups: 10
+    maxage: 30
+    compress: true
+  jwt:
+    secret: 518d0829-4013-4ce4-8d08-294013dce4da
+    expiration: 24
+  database:
+    driver: mysql
+    source: root:password@tcp(localhost:3306)/soybean?charset=utf8mb4&parseTime=True&loc=Local
+    maxIdleConns: 10
+    maxOpenConns: 100
+    connMaxIdleTime: 0
+    connMaxLifeTime: 3600
+  redis:
+    host: localhost
+    port: 6379
+    password: ""
+    db: 0
